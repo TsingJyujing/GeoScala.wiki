@@ -1,7 +1,7 @@
 
-## WIKI 导航
+## Navi
 
-##### [首页](?file=首页 "返回首页")
+##### [Home](/Home)
 
 ##### Guide to Geo Scala
 - [Geographical Point](/TsingJyujing/GeoScala/wiki/Geographical%20Point "Geographical Point")
@@ -14,7 +14,3 @@
 ##### Usage Example
 - [Generate a Heatmap](/TsingJyujing/GeoScala/wiki/Generate%20a%20Heatmap "Generate a Heatmap")
 - [Point Cluster Manual](/TsingJyujing/GeoScala/wiki/Point%20Cluster%20Manual "Point Cluster Manual")
-
-
-﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
-**This wiki is created by [[amWiki](https://amwiki.org)]**

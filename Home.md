@@ -15,5 +15,4 @@ It support:
 - Clean and filter route with noises
 - (TODO) Add road-network processing support
 
-
 **It's tool to process GPS data usefully and quiet easily**
