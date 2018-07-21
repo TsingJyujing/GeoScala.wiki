@@ -2,7 +2,7 @@
 
 ## Introduction
 Heatmap is is statistical graph of geographical density information.
-![](../images/001/20180206-d3edef80.png)
+![](/TsingJyujing/GeoScala/wiki/images/001/20180206-d3edef80.png)
 
 The algorithm is quiet simple:
 1. Split earth into grids;
@@ -11,7 +11,7 @@ The algorithm is quiet simple:
 
 The grid looks like this:
 
-![](../images/001/20180206-e0510194.png)
+![](/TsingJyujing/GeoScala/wiki/images/001/20180206-e0510194.png)
 
 ## How to use Heatmap
 The type of value you statistic should extends Addable:
