@@ -26,6 +26,12 @@ You can also calculate the distance to other objects by implementing `GeoDistanc
 
 There're some classes has implemented these interface like `GeoLine`
 
+**New Feature:** You can use operator `~>` as alias of `geoTo` since 2.8.8. So the distance can be solved like this:
+
+```scala
+val d = a ~> b
+```
+
 ### GeoHash Code
 The `object IHashableGeoBlock` provides statical methods to convert data between Point and GeoHash, this GeoHash is quite different with the tradictional GeoHash because it provides an accuracy searching and indexing of geo points.
 
